@@ -132,7 +132,7 @@ function App() {
         <a className="brand" href="#home">
           <span className="brand-mark">D.</span>
           <span>
-            DAWOOD<span className="brand-muted"> / ENGINEER</span>
+            DAWOOD ALI SHAIK<span className="brand-muted"> / ENGINEER</span>
           </span>
         </a>
         <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle menu">
@@ -454,7 +454,7 @@ function App() {
         <a className="brand" href="#home">
           <span className="brand-mark">D.</span>
           <span>
-            DAWOOD<span className="brand-muted"> / ENGINEER</span>
+            DAWOOD ALI SHAIK<span className="brand-muted"> / ENGINEER</span>
           </span>
         </a>
         <span>Designed &amp; built with purpose · © {new Date().getFullYear()} Dawood Ali Shaik</span>

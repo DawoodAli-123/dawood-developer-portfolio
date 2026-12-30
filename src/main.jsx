@@ -255,7 +255,7 @@ function App() {
                 <em>Product impact.</em>
               </h2>
               <div className="profile-frame">
-                <img src="/profile.jpg" alt="Dawood Ali Shaik" />
+                <img src="/dawood-profile.jpg" alt="Dawood Ali Shaik" />
               </div>
             </div>
             <div>

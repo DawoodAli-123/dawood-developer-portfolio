@@ -91,23 +91,23 @@ const experience = [
 const certs = [
   {
     title: 'AWS Certified Cloud Practitioner',
-    url: 'https://www.credly.com/badges/931df745-6069-452e-b093-ad21227142bc',
+    url: 'https://www.credly.com/badges/YOUR-AWS-BADGE-ID',
   },
   {
     title: 'Microsoft Azure Fundamentals (AZ-900)',
-    url: 'https://learn.microsoft.com/en-us/users/dawoodalishaik-6889/credentials/f3d2698dfe1ee88d?ref=https%3A%2F%2Fwww.linkedin.com%2F',
+    url: 'https://learn.microsoft.com/api/credentials/share/en-us/YOUR-AZURE-ID',
   },
   {
     title: 'Databricks Certified Data Engineer Associate',
-    url: 'https://credentials.databricks.com/c534274a-eac0-454b-a496-3e940e3f076d#acc.lL2iXM4B',
+    url: 'https://credentials.databricks.com/YOUR-DATABRICKS-ID',
   },
   {
     title: 'Claude Certified Developer – Foundations',
-    url: 'https://www.credly.com/badges/f8f493b4-390f-42be-a85e-c6db0b8717bf',
+    url: 'https://YOUR-CLAUDE-FOUNDATIONS-URL',
   },
   {
     title: 'Claude Code 101',
-    url: 'https://verify.skilljar.com/c/y2fjsiqad4ao',
+    url: 'https://YOUR-CLAUDE-CODE-URL',
   },
   {
     title: 'ServiceNow Certified System Administrator',
@@ -249,10 +249,15 @@ function App() {
         <section className="section wrap" id="about">
           <div className="section-kicker">01 / ABOUT ME</div>
           <div className="about-grid">
-            <h2>
-              Backend thinking.<br />
-              <em>Product impact.</em>
-            </h2>
+            <div>
+              <h2>
+                Backend thinking.<br />
+                <em>Product impact.</em>
+              </h2>
+              <div className="profile-frame">
+                <img src="/profile.jpg" alt="Dawood Ali Shaik" />
+              </div>
+            </div>
             <div>
               <p className="large-copy">
                 I build backend services that are dependable, maintainable and ready for real-world workloads.

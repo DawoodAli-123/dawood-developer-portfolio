@@ -1,27 +1,41 @@
 # Dawood Ali Shaik — Developer Portfolio
 
-A responsive, dark-theme React + Vite portfolio for a Python Backend Engineer.
+A personal developer portfolio showcasing my work as a **Python Backend & GenAI Engineer**, highlighting enterprise platforms, microservices projects, technical skills, and certifications.
 
-## Run locally
+## Highlights
 
-1. Install Node.js (LTS).
-2. In this folder, run:
-   ```bash
-   npm install
-   npm run dev
-   ```
-3. Open the local URL printed by Vite.
-4. Create a production build with `npm run build`.
+- **Modern Dark UI:** Responsive layout built with React, custom CSS, `DM Mono`, `DM Sans`, and `Manrope` typography, and `lucide-react` icons.
+- **Interactive Certification Cards:** Clickable certification entries with hover animations that link directly to verified credentials.
+- **Structured Showcase:** Dedicated sections for Hero/Profile, About, Toolkit/Skills, Experience, Selected Projects, Certifications, and Contact.
+- **Mobile Friendly:** Sticky navigation bar with a collapsible mobile menu and responsive grid layouts.
 
-## Personal details to update before publishing
+## Featured Projects
 
-Search `src/main.jsx` for these placeholders and replace them:
-- `YOUR_EMAIL@example.com`
-- `YOUR-LINKEDIN`
-- `YOUR-GITHUB`
+1. **Lumos — Enterprise Automation Testing Platform**
+   - Flask-based platform for orchestrating automated test executions with a multithreaded dispatcher (20 concurrent threads) and Docker-isolated runs.
+   - **Stack:** Python, Flask, Flask-RESTX, PostgreSQL, Docker, GitLab CI/CD.
+2. **Secure Task Management — FastAPI Microservices System**
+   - Independently structured services featuring JWT authentication, RBAC, async endpoints, pagination, and strict Pydantic validation.
+   - **Stack:** FastAPI, Python, PostgreSQL, SQLAlchemy, Pydantic, Docker Compose.
 
-Add your latest resume PDF to `public/Dawood-Ali-Shaik-Resume.pdf` and add a resume download link if you want it available from the site. Confirm the experience end date and all project metrics before publishing. The current experience entry uses the supplied TCS timeline and should be adjusted if your final relieving date differs.
+## Tech Stack
 
-## Deploy
+- **Frontend:** React, Vite, CSS3, Lucide React
+- **Fonts:** Manrope, DM Sans, DM Mono (Google Fonts)
 
-Run `npm run build`; deploy the generated `dist` folder to Vercel, Netlify, GitHub Pages (with the appropriate Vite base setting), or another static hosting provider.
+## Getting Started
+
+To run this project locally:
+
+```bash
+# Clone the repository
+git clone [https://github.com/DawoodAli-123/dawood-developer-portfolio.git](https://github.com/DawoodAli-123/dawood-developer-portfolio.git)
+
+# Navigate into the project directory
+cd dawood-developer-portfolio
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev

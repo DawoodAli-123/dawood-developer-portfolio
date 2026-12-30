@@ -89,12 +89,30 @@ const experience = [
 ];
 
 const certs = [
-  'AWS Certified Cloud Practitioner',
-  'Microsoft Azure Fundamentals (AZ-900)',
-  'Databricks Certified Data Engineer Associate',
-  'Claude Certified Developer – Foundations',
-  'Claude Code 101',
-  'ServiceNow Certified System Administrator',
+  {
+    title: 'AWS Certified Cloud Practitioner',
+    url: 'https://www.credly.com/badges/931df745-6069-452e-b093-ad21227142bc',
+  },
+  {
+    title: 'Microsoft Azure Fundamentals (AZ-900)',
+    url: 'https://learn.microsoft.com/en-us/users/dawoodalishaik-6889/credentials/f3d2698dfe1ee88d?ref=https%3A%2F%2Fwww.linkedin.com%2F',
+  },
+  {
+    title: 'Databricks Certified Data Engineer Associate',
+    url: 'https://credentials.databricks.com/c534274a-eac0-454b-a496-3e940e3f076d#acc.lL2iXM4B',
+  },
+  {
+    title: 'Claude Certified Developer – Foundations',
+    url: 'https://www.credly.com/badges/f8f493b4-390f-42be-a85e-c6db0b8717bf',
+  },
+  {
+    title: 'Claude Code 101',
+    url: 'https://verify.skilljar.com/c/y2fjsiqad4ao',
+  },
+  {
+    title: 'ServiceNow Certified System Administrator',
+    url: 'https://YOUR-SERVICENOW-URL',
+  },
 ];
 
 function App() {
@@ -383,11 +401,18 @@ function App() {
           </div>
           <div className="cert-grid">
             {certs.map((c, i) => (
-              <div className="cert" key={c}>
+              <a
+                className="cert"
+                key={c.title}
+                href={c.url}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`View ${c.title} credential`}
+              >
                 <span>0{i + 1}</span>
-                <p>{c}</p>
+                <p>{c.title}</p>
                 <ArrowUpRight size={17} />
-              </div>
+              </a>
             ))}
           </div>
         </section>

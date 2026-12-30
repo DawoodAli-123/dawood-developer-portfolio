@@ -91,23 +91,23 @@ const experience = [
 const certs = [
   {
     title: 'AWS Certified Cloud Practitioner',
-    url: 'https://www.credly.com/badges/YOUR-AWS-BADGE-ID',
+    url: 'https://www.credly.com/badges/931df745-6069-452e-b093-ad21227142bc',
   },
   {
     title: 'Microsoft Azure Fundamentals (AZ-900)',
-    url: 'https://learn.microsoft.com/api/credentials/share/en-us/YOUR-AZURE-ID',
+    url: 'https://learn.microsoft.com/en-us/users/dawoodalishaik-6889/credentials/f3d2698dfe1ee88d?ref=https%3A%2F%2Fwww.linkedin.com%2F',
   },
   {
     title: 'Databricks Certified Data Engineer Associate',
-    url: 'https://credentials.databricks.com/YOUR-DATABRICKS-ID',
+    url: 'https://credentials.databricks.com/c534274a-eac0-454b-a496-3e940e3f076d#acc.lL2iXM4B',
   },
   {
     title: 'Claude Certified Developer – Foundations',
-    url: 'https://YOUR-CLAUDE-FOUNDATIONS-URL',
+    url: 'https://www.credly.com/badges/f8f493b4-390f-42be-a85e-c6db0b8717bf',
   },
   {
     title: 'Claude Code 101',
-    url: 'https://YOUR-CLAUDE-CODE-URL',
+    url: 'https://verify.skilljar.com/c/y2fjsiqad4ao',
   },
   {
     title: 'ServiceNow Certified System Administrator',
